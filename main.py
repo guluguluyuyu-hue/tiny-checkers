@@ -60,7 +60,7 @@ def moves(b, side):
 
 def score(b):
   s = sum((KV if p&3 == 2 else MV)[i] if p < 3 else -(KV if p&3 == 2 else MV)[31-i] for i, p in enumerate(b) if p)
-  return s + s*(b.count(0) - 8)//96
+  return s + s*(b.count(0) - 8)//80
 
 TT, N, BUD, BM = {}, 0, 0, None
 
