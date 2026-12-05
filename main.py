@@ -99,7 +99,7 @@ def choose(b, side, quiet):
   ms = moves(b, side)
   if len(ms) == 1: return "".join(NM[s] for s in ms[0][0])
   n = 32 - b.count(0)
-  BUD = (15600, 5200, 2600, 1500)[(n > 6) + (n > 10) + (n > 19)]
+  BUD = (15600, 6500, 2600, 1500)[(n > 6) + (n > 10) + (n > 19)]
   N, BM = 0, ms[0]
   for depth in range(1, 60):
     search(b, side, depth, -10000, 10000, 0, quiet)
